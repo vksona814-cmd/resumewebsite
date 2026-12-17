@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sona V K - Resume</title>
+
+<style>
+  @page { size: A4; margin: 0; }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: #f1f2f6;
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+    color: #111111;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    background: #ffffff;
+    padding: 36px 48px;
+  }
+
+  a {
+    color: #1F2A5C;
+    text-decoration: underline;
+  }
+
+  /* PHOTO ADDITION: HEADER ALIGNMENT */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .header-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .photo-container {
+    width: 120px;
+    flex-shrink: 0;
+  }
+
+  .profile-photo {
+    width: 120px;
+    height: 145px;
+    object-fit: cover;
+    border: 2px solid #1F2A5C;
+    border-radius: 4px;
+    display: block;
+  }
+
+  header h1 {
+    margin: 0 0 4px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1F2A5C;
+  }
+
+  .title {
+    margin: 0 0 6px;
+    font-size: 14.67px;
+    color: #333333;
+  }
+
+  .contact {
+    margin: 0 0 2px;
+    font-size: 13.33px;
+    color: #333333;
+  }
+
+  section {
+    margin-top: 14px;
+    padding-top: 6px;
+    border-top: 1px solid #1F2A5C;
+  }
+
+  h2 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #1F2A5C;
+  }
+
+  h3 {
+    margin: 6px 0 2px;
+    font-size: 14.67px;
+    font-weight: 700;
+  }
+
+  .meta {
+    margin: 0 0 2px;
+    font-size: 14.67px;
+    color: #333333;
+  }
+
+  .tech {
+    margin: 0 0 4px;
+    font-size: 13.33px;
+    font-style: italic;
+    color: #333333;
+  }
+
+  p {
+    margin: 0;
+    font-size: 14.67px;
+    line-height: 1.5;
+  }
+
+  ul {
+    margin: 2px 0 6px;
+    padding-left: 20px;
+    font-size: 14.67px;
+    line-height: 1.5;
+  }
+
+  li {
+    margin-bottom: 2px;
+  }
+
+  .entry {
+    margin-bottom: 8px;
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+    }
+
+    .page {
+      margin: 0;
+      width: auto;
+      min-height: 0;
+      padding: 36px 48px;
+    }
+
+    section {
+      break-inside: avoid;
+    }
+
+    .profile-photo {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      width: 100%;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    .photo-container {
+      width: 90px;
+    }
+
+    .profile-photo {
+      width: 90px;
+      height: 110px;
+    }
+  }
+
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+  <header>
+
+    <!-- ORIGINAL RESUME HEADER CONTENT -->
+
+    <div class="header-content">
+
+      <h1>Sona V K</h1>
+
+      <p class="title">
+        Computer Science and Engineering Student 
+        
+      </p>
+
+      <p class="contact">
+        Phone: 7795401586 |
+        Email: <a href="mailto:vksona814@gmail.com">vksona814@gmail.com</a> |
+        Location: Chikkamagaluru, Karnataka, India
+      </p>
+
+      <p class="contact">
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/sona-v-k-274784370">linkedin.com/in/sona-v-k-274784370</a>
+        |
+        GitHub:
+        <a href="https://github.com/vksona814-cmd">github.com/vksona814-cmd</a>
+      </p>
+
+    </div>
+
+    <!-- ADDED PHOTO ON RIGHT SIDE -->
+
+    <div class="photo-container">
+
+      <img
+        src="images/profile.jpg.jpeg"
+        alt="Sona V K Profile Photo"
+        class="profile-photo">
+
+    </div>
+
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>Computer Science and Engineering student with a CGPA of 9.03 and hands-on skills in Java, Python, and web development, built through academic projects. Interested in software development, problem-solving and learning emerging technologies. Currently undertaking a Quantum Computing internship/training, and seeking a fresher software development or IT role where I can keep growing.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+
+    <div class="entry">
+      <h3>Bachelor of Engineering, Computer Science and Engineering | Expected 2028</h3>
+      <p class="meta">Adichunchanagiri Institute of Technology, Chikkamagaluru</p>
+
+      <ul>
+        <li>CGPA: 9.03/10 (current)</li>
+        <li>Current class: 5th CS-A</li>
+      </ul>
+    </div>
+
+    
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+
+    <ul>
+      <li>Programming Languages: Java, Python, C, C++</li>
+      <li>Web Technologies: HTML, CSS, JavaScript, PHP</li>
+      <li>Databases: SQL, SQLite</li>
+      <li>Frameworks: Django, FastAPI, React</li>
+      <li>Tools and Platforms: GitHub, Google Colab, Qiskit</li>
+      <li>Additional Knowledge: Full Stack Development, Machine Learning, Quantum Computing fundamentals</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Internship</h2>
+
+    <h3>1M1B: Quantum Computing Internship / Training | Ongoing</h3>
+
+    <ul>
+      <li>Currently undertaking training in Quantum Computing.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <h3>DyslexiaDetect AI: Smart Screening and Personalized Learning Support</h3>
+
+      <p class="tech">
+        Technologies: React, Vite, Python, FastAPI, Gemini API, Machine Learning, SQLite
+      </p>
+
+      <ul>
+        <li>An AI-powered educational screening and personalized learning-support platform for children aged 5 to 13.</li>
+        <li>Academic project; it is not a medical diagnosis tool.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <h3>Quantum Coin Flip</h3>
+
+      <p class="tech">
+        Technologies: Python, Qiskit, Google Colab
+      </p>
+
+      <ul>
+        <li>A beginner quantum computing project demonstrating coin-flipping concepts, qubits, quantum measurement and probability outcomes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications and Achievements</h2>
+
+    <ul>
+      <li>AI Skills Passport, EY and Microsoft</li>
+      <li>AI for Sustainability Development, IBM SkillsBuild Completion Certificate</li>
+      <li>AI Literacy, IBM SkillsBuild Badge</li>
+      <li>Fundamentals of Object-Oriented Programming, NPTEL Elite Certification</li>
+      <li>The Joy of Computing Using Python, NPTEL Elite Certification with Silver Medal</li>
+      <li>Full Stack Development Using Django Framework, Completion Certificate</li>
+      <li>Front-End Development with PHP, Completion Certificate</li>
+      <li>Global Datathon, Hackathon Participation Certificate</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Personal Interests</h2>
+
+    <p>
+      Reading books, exploring technology, learning new things and developing technical skills.
+    </p>
+  </section>
+
+</main>
+
+</body>
+</html>
